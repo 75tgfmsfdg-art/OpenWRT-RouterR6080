@@ -41,3 +41,6 @@ The OpenWrt device page describes the R6080 as a dual-band AC1000 router with 10
 
 OpenWrt is free software under its component licenses. `nmrpflash` is GPL-3.0-or-later. This kit links to upstream sources and does not redistribute firmware or nmrpflash binaries.
 
+## Project updates
+
+Routine verified updates follow the [shared project publishing and improvement policy](https://github.com/75tgfmsfdg-art/Persona-Independent-AI/blob/main/docs/PROJECT-PUBLISHING-POLICY.md).

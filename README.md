@@ -37,6 +37,7 @@ The OpenWrt device page describes the R6080 as a dual-band AC1000 router with 10
 - [OpenWrt first installation guide](https://openwrt.org/docs/guide-quick-start/factory_installation)
 - [OpenWrt sysupgrade guide](https://openwrt.org/docs/guide-user/installation/generic.sysupgrade)
 - [OpenWrt configuration backup guide](https://openwrt.org/docs/guide-user/troubleshooting/backup_restore)
+- [LuCI SNAT validation upstream review (2026-12-20)](docs/UPSTREAM-LUCI-SNAT-REVIEW-2026-12-20.md) records an open, unmerged UI change. It is not deployed or recommended for the current router release.
 - [nmrpflash upstream project](https://github.com/jclehner/nmrpflash)
 
 OpenWrt is free software under its component licenses. `nmrpflash` is GPL-3.0-or-later. This kit links to upstream sources and does not redistribute firmware or nmrpflash binaries.

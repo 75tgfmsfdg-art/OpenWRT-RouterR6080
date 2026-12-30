@@ -13,21 +13,23 @@ If the home relay is off or disconnected, the relay path is unavailable. For dir
 
 ## Configure a narrow TCP relay
 
-On the home relay, first confirm the router's LAN IP and SSH port from the router's own settings. The common OpenWrt defaults below are examples; replace them for your network.
+On the home relay, first confirm the router's actual LAN IP and SSH port from the router's own settings. Do not assume a default address.
 
 Windows PowerShell (if Tailscale is installed in the default location):
 
 ```powershell
+$RouterLanIp = "<router-lan-ip>"
 & "$env:ProgramFiles\Tailscale\tailscale.exe" serve status
-& "$env:ProgramFiles\Tailscale\tailscale.exe" serve --bg --tcp=2222 tcp://192.168.1.1:22
+& "$env:ProgramFiles\Tailscale\tailscale.exe" serve --bg --tcp=2222 "tcp://${RouterLanIp}:22"
 & "$env:ProgramFiles\Tailscale\tailscale.exe" serve status
 ```
 
 On Linux or macOS, use the installed CLI with the same subcommands:
 
 ```sh
+ROUTER_LAN_IP="<router-lan-ip>"
 sudo tailscale serve status
-sudo tailscale serve --bg --tcp=2222 tcp://192.168.1.1:22
+sudo tailscale serve --bg --tcp=2222 "tcp://${ROUTER_LAN_IP}:22"
 sudo tailscale serve status
 ```
 

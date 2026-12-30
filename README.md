@@ -11,6 +11,8 @@ This is a community field guide. It is not an official OpenWrt or NETGEAR projec
 - [Identify and install](docs/INSTALL-R6080.md)
 - [Cross-platform host setup](docs/CROSS-PLATFORM.md)
 - [Routine operation and recovery](docs/OPERATIONS-RECOVERY.md)
+- [Firmware readiness checklist](docs/FIRMWARE_READINESS_25.12.7.md)
+- [Restricted Persona SSH audit key](docs/PERSONA-SSH-ACCESS.md)
 - [Privacy and safe sharing](docs/PRIVACY.md)
 - [Verified upstream source repositories and package feeds](docs/RESOURCES.md)
 - `scripts/verify-firmware.ps1` and `scripts/verify-firmware.sh` — local SHA-256 checks; they do not download or flash firmware.

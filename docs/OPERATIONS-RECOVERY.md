@@ -53,3 +53,8 @@ After reboot, verify the model and release, WAN/LAN/Wi-Fi, the WireGuard interfa
 
 For a boot failure, consult the exact device page's failsafe/debrick section. The R6080 device page points to NMRP recovery; its recovery flow is model-specific and requires direct Ethernet. Avoid blind flashing or power removal during a write. If recovery instructions do not match the physical router variant, stop and get model-specific help.
 
+## R6080 recovery clarification
+
+For the R6080, the OpenWrt device page identifies `nmrpflash` over direct Ethernet as the model-specific OpenWrt installation/recovery route. Do not substitute Wi-Fi or generic TFTP steps. The Netgear manual's Reset/WPS procedure erases configured settings; it is not documented as reinstalling firmware. A slowly blinking power LED may indicate firmware corruption, for which the manual directs the owner to Netgear support. Therefore, do not treat the reset button as firmware rollback. Keep an in-place update gated on an authenticated configuration backup and a ready, direct-Ethernet NMRP recovery host.
+
+Sources: [OpenWrt R6080 device page](https://openwrt.org/toh/netgear/r6080); [Netgear R6080 user manual](https://www.downloads.netgear.com/files/GDC/R6080/R6080_UM_EN.pdf).
